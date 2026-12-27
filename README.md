@@ -62,3 +62,4 @@ Enable the cleaner for the standard junk categories and nothing else for the fir
 Wise Disk Cleaner Pro is a product of WiseCleaner. Windows is a trademark of Microsoft Corporation. The views here are one user's working habits on aging hardware and are not vendor guidance.
 
 <!-- m:46258fe504 -->
+
